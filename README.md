@@ -15,8 +15,6 @@
 git clone https://github.com/junyatakechi/fact-visualization-jayt-core-logic-skill.git .claude/skills/fact-visualization-jayt-core-logic-skill
 ```
 
-Codex では、`.claude/skills/` を `.agents/skills/` に替えてクローンする。
-
 ## セットアップ
 
 なし。
