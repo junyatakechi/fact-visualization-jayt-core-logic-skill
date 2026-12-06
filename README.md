@@ -9,11 +9,13 @@
 
 ## インストール
 
-プロジェクトのフォルダで、`.agents/skills/` にクローンする。
+プロジェクトのフォルダで、Claude Code では `.claude/skills/` に、Codex では `.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/fact-visualization-jayt-core-logic-skill.git .agents/skills/fact-visualization-jayt-core-logic-skill
+git clone https://github.com/junyatakechi/fact-visualization-jayt-core-logic-skill.git .claude/skills/fact-visualization-jayt-core-logic-skill
 ```
+
+Codex では、`.claude/skills/` を `.agents/skills/` に替えてクローンする。
 
 ## セットアップ
 
