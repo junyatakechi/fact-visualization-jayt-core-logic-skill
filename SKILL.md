@@ -2,7 +2,7 @@
 name: fact-visualization-jayt-core-logic-skill
 description: "文脈: 目的に沿った事実の図解。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.3.8"
+  skill-version: "0.4.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -17,6 +17,7 @@ metadata:
 | 色 | 事実を図解するとき、色をどう使い、色の意味をどう示すか | [color.md](references/color.md) | `message.md` | — |
 | 値と軸の見せ方 | 事実を図解するとき、値と軸の目盛りをどう見せるか | [value-labels.md](references/value-labels.md) | — | — |
 | 図の示唆 | 事実を図解したとき、図の下に、どんな示唆を、どう書くか | [insights.md](references/insights.md) | `message.md` | — |
+| 図の引き算 | 図を作る・直すとき、要素を足すことと引くことの、どちらから考えるか | [diagram-subtraction.md](references/diagram-subtraction.md) | — | — |
 
 # このスキルの設計上の決まりごと
 
